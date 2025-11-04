@@ -20,7 +20,6 @@ app.use((req, res, next) => {
 app.use('/', createProxyMiddleware({
   target: TARGET,
   changeOrigin: true,
-  pathRewrite: { '^/api': '' }, // /api/foo => /foo on target
   onProxyRes(proxyRes) {
     // remove or change CORS headers from target if present
     delete proxyRes.headers['access-control-allow-origin'];
