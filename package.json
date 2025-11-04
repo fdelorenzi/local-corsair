@@ -1,0 +1,41 @@
+{
+  "name": "local-corsair",
+  "version": "0.1.0-alpha",
+  "description": "A lightweight CORS proxy for local development and testing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "cors",
+    "proxy",
+    "development",
+    "local",
+    "testing",
+    "frontend",
+    "backend",
+    "express",
+    "middleware"
+  ],
+  "author": {
+    "name": "fdelorenzi",
+    "url": "https://github.com/fdelorenzi"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fdelorenzi/local-corsair.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fdelorenzi/local-corsair/issues"
+  },
+  "homepage": "https://github.com/fdelorenzi/local-corsair#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^3.0.5"
+  }
+}
